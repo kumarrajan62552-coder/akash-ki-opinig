@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1218032994497734');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1218032994497734&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKASH GALAXY - Join Official Channel</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #080712;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Subtle cosmic stars background */
+    .stars-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1.2px 1.2px at 10% 15%, rgba(255, 255, 255, 0.35), transparent),
+        radial-gradient(1.2px 1.2px at 25% 40%, rgba(255, 255, 255, 0.25), transparent),
+        radial-gradient(1.5px 1.5px at 45% 12%, rgba(255, 255, 255, 0.4), transparent),
+        radial-gradient(1px 1px at 65% 28%, rgba(255, 255, 255, 0.25), transparent),
+        radial-gradient(1.4px 1.4px at 85% 18%, rgba(255, 255, 255, 0.3), transparent),
+        radial-gradient(1.2px 1.2px at 15% 75%, rgba(255, 255, 255, 0.2), transparent),
+        radial-gradient(1.5px 1.5px at 35% 88%, rgba(255, 255, 255, 0.3), transparent),
+        radial-gradient(1px 1px at 78% 72%, rgba(255, 255, 255, 0.25), transparent),
+        radial-gradient(1.2px 1.2px at 92% 60%, rgba(255, 255, 255, 0.3), transparent),
+        radial-gradient(1px 1px at 55% 92%, rgba(255, 255, 255, 0.2), transparent),
+        radial-gradient(1px 1px at 8% 48%, rgba(255, 255, 255, 0.25), transparent),
+        radial-gradient(1.3px 1.3px at 94% 38%, rgba(255, 255, 255, 0.22), transparent);
+      background-size: 320px 320px;
+      z-index: 0;
+    }
+
+    /* Ambient cyan/purple glow behind card */
+    .ambient-glow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 22% 72%, rgba(34, 211, 238, 0.12), transparent 42%),
+        radial-gradient(circle at 78% 28%, rgba(168, 85, 247, 0.14), transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(236, 72, 153, 0.06), transparent 55%);
+      z-index: 0;
+    }
+
+    /* Gradient Text Utility */
+    .text-galaxy-gradient {
+      background: linear-gradient(90deg, #22d3ee 0%, #818cf8 45%, #ec4899 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* AG Logo Ring with gradient border and glow */
+    .logo-ring {
+      background: linear-gradient(135deg, #22d3ee 0%, #a855f7 55%, #ec4899 100%);
+      box-shadow: 0 0 28px rgba(168, 85, 247, 0.32), 0 0 14px rgba(34, 211, 238, 0.22);
+    }
+
+    /* CTA Button gradient & glow */
+    .cta-btn {
+      background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 38%, #a855f7 78%, #b565f7 100%);
+      box-shadow: 0 10px 30px -4px rgba(56, 189, 248, 0.42), 0 8px 24px -6px rgba(168, 85, 247, 0.5);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 14px 36px -4px rgba(56, 189, 248, 0.55), 0 10px 28px -6px rgba(168, 85, 247, 0.65);
+    }
+
+    .cta-btn:active {
+      transform: translateY(1px) scale(0.985);
+      filter: brightness(0.98);
+    }
+
+    /* Pulsing Live Dot */
+    @keyframes pulse-dot {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.7);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(34, 211, 238, 0);
+      }
+    }
+
+    .live-dot {
+      animation: pulse-dot 2s infinite;
+    }
+
+    /* Tabular numbers for steady timer */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="min-h-screen w-full flex items-center justify-center p-4 relative selection:bg-cyan-500/30 selection:text-white">
+  <!-- Background Effects -->
+  <div class="stars-bg" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Main Centered Mobile-First Card -->
+  <main class="relative z-10 w-full max-w-[380px] rounded-[28px] bg-[#110e1f]/95 backdrop-blur-md border border-white/10 shadow-[0_24px_80px_rgba(0,0,0,0.75)] overflow-hidden">
+    <!-- Top Accent Gradient Bar -->
+    <div class="h-[4px] w-full bg-gradient-to-r from-[#22d3ee] via-[#a855f7] to-[#ec4899]"></div>
+
+    <!-- Card Inner Content -->
+    <div class="px-6 pt-10 pb-8 flex flex-col items-center text-center">
+      
+      <!-- Logo Badge (AG) -->
+      <div class="logo-ring w-[116px] h-[116px] rounded-full p-[3px] flex items-center justify-center mb-7">
+        <div class="w-full h-full rounded-full bg-[#110e1f] flex items-center justify-center">
+          <span class="text-[36px] font-black tracking-tight text-galaxy-gradient select-none">AG</span>
+        </div>
+      </div>
+
+      <!-- Status Pill: LIVE NOW -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#181528] border border-white/10 shadow-inner mb-5">
+        <span class="live-dot w-2.5 h-2.5 rounded-full bg-[#22d3ee]"></span>
+        <span class="text-[11px] font-bold tracking-[0.14em] text-white/90 uppercase">LIVE NOW</span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="text-[30px] sm:text-[32px] font-black tracking-tight leading-tight uppercase mb-2">
+        <span class="text-white">AKASH </span>
+        <span class="text-galaxy-gradient">GALAXY</span>
+      </h1>
+
+      <!-- Active Members Subtext -->
+      <p class="text-[15px] text-white/75 mb-7">
+        <strong class="text-white font-semibold">70,301+</strong> active members
+      </p>
+
+      <!-- Feature Pill Box -->
+      <div class="w-full rounded-2xl bg-[#18142b]/90 border border-white/[0.08] px-3 py-3.5 flex items-center justify-between mb-5 shadow-inner">
+        <!-- Left Feature: 100% Free -->
+        <div class="flex-1 flex items-center justify-center gap-2">
+          <svg class="w-4 h-4 text-[#22d3ee] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
+          </svg>
+          <span class="text-[13px] font-semibold text-white/95 whitespace-nowrap">100% Free</span>
+        </div>
+
+        <!-- Vertical Divider -->
+        <div class="w-[1px] h-5 bg-white/15 shrink-0"></div>
+
+        <!-- Right Feature: Instant Access -->
+        <div class="flex-1 flex items-center justify-center gap-2">
+          <svg class="w-4 h-4 text-[#ec4899] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+          </svg>
+          <span class="text-[13px] font-semibold text-white/95 whitespace-nowrap">Instant Access</span>
+        </div>
+      </div>
+
+      <!-- Countdown Timer Box -->
+      <div class="w-full rounded-[20px] bg-[#161228]/95 border border-white/[0.08] py-6 px-4 mb-7 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]">
+        <p class="text-[11px] font-semibold tracking-[0.18em] text-white/60 uppercase mb-2.5">
+          OFFER ENDS IN
+        </p>
+        <div id="countdown" class="text-[42px] sm:text-[44px] font-extrabold tracking-[0.12em] text-white leading-none tabular-nums">
+          08:06
+        </div>
+      </div>
+
+      <!-- Primary CTA Button -->
+      <a
+        href="https://t.me/+8PWe65vv7JJlMjdl"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta-btn w-full py-4 px-6 rounded-[18px] flex items-center justify-center gap-3 text-white font-extrabold text-[15px] tracking-[0.06em] uppercase no-underline mb-5 cursor-pointer select-none"
+      >
+        <!-- White Circular Telegram Icon -->
+        <span class="w-8 h-8 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
+          <svg class="w-4 h-4 text-[#7c3aed] -ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+        </span>
+        <span>JOIN CHANNEL</span>
+      </a>
+
+      <!-- Footer Security Badge -->
+      <div class="inline-flex items-center justify-center gap-2 text-white/50">
+        <svg class="w-3.5 h-3.5 text-[#22d3ee]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+        </svg>
+        <span class="text-[11px] font-semibold tracking-[0.14em] uppercase">SECURE &amp; VERIFIED</span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Live Countdown Script -->
+  <script>
+    (function () {
+      const countdownEl = document.getElementById('countdown');
+      // Starting time: 08:06 (486 seconds)
+      const INITIAL_SECONDS = 8 * 60 + 6;
+      let remaining = INITIAL_SECONDS;
+
+      function formatTime(totalSeconds) {
+        const mins = Math.floor(totalSeconds / 60);
+        const secs = totalSeconds % 60;
+        return (
+          String(mins).padStart(2, '0') +
+          ':' +
+          String(secs).padStart(2, '0')
+        );
+      }
+
+      function tick() {
+        if (countdownEl) {
+          countdownEl.textContent = formatTime(remaining);
+        }
+        if (remaining <= 0) {
+          // Smoothly reset back to 08:06 when it reaches 00:00
+          remaining = INITIAL_SECONDS;
+        } else {
+          remaining -= 1;
+        }
+      }
+
+      // Render immediately, then update every second
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
+</body>
+</html>
